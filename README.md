@@ -1,6 +1,6 @@
 # Font Development with FontLab for Baravu
 
-<img width="1200" height="735" alt="image" src="https://github.com/user-attachments/assets/9f1f3d67-329d-4026-92ff-4fb9f5c1f595" />
+<img width="1201" height="721" alt="image" src="https://github.com/user-attachments/assets/1bdff665-1263-4a73-af9a-b81ad50a640f" />
 
 This guide documents the development, modification, and maintenance of the **Baravu Tulu Tigalari Unicode font** using FontLab.
 
